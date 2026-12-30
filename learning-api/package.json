@@ -1,0 +1,9 @@
+{
+  "name": "@ai-ml-hub/learning-api",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": { "dev": "bun --watch src/server.ts", "start": "bun src/server.ts" },
+  "dependencies": { "@elysiajs/cors": "latest", "elysia": "latest", "zod": "latest", "mysql2": "^3.11.5", "dotenv": "^16.4.7", "drizzle-orm": "^0.36.4" },
+  "devDependencies": { "drizzle-kit": "^0.30.1" }
+}

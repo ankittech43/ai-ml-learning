@@ -1,0 +1,19 @@
+{
+  "name": "ai-ml-learning-hub",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "workspaces": ["apps/*", "packages/*", "learning-api"],
+  "scripts": {
+    "dev": "bun run --filter '*' dev",
+    "dev:frontend": "bun --cwd apps/frontend run dev",
+    "dev:backend": "bun --cwd apps/backend run dev",
+    "dev:learning-api": "bun --cwd learning-api run dev",
+    "build": "bun run --filter '*' build",
+    "test": "bun test",
+    "db:generate": "echo Database uses database/schema.sql migrations",
+    "db:migrate": "mysql -u root -p ai_learning_hub < database/schema.sql",
+    "db:seed": "bun learning-api/src/seed.ts",
+    "db:studio": "echo Use MySQL Workbench or your configured MySQL client"
+  }
+}
